@@ -1,7 +1,7 @@
 # A Robot --- Delivery Simulation
 A console-based JavaScript project inspired by Chapter 7 of Eloquent JavaScript, simulating automated parcel delivery across a village.
 ## Goal
-Deliver all parcels to their destinations while not having unnecessary movements.
+Deliver all parcels to their destinations while eliminating unnecessary movements.
 ## Development approach phases
 - Phase 1 — Requirements analysis: Define the goal, delivery rules, constraints and criteria.
 - Phase 2 — System design: Design the road graph, parcel structure, village state and simulation engine.
